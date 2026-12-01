@@ -2,16 +2,16 @@
 
 ## Current state
 
-Score: 6/10 (was 4/10) — app now has the full MAUI layout and its shared XAML/C#
-compiles (XamlC) against the core; platform heads are CI-built only, no persistence yet.
+Score: 6/10 (was 4/10). The MAUI 11 migration includes shared XAML/C# compilation,
+an Android Debug build, and an iOS simulator build and launch gate. App data is
+still held in memory.
 
 ## Backlog
 
-- P0: Confirm the new `android` CI job is green on GitHub (never run locally:
-  this container has no Android SDK / MAUI workload). Fix whatever it reports.
+- P1 (owner decision): review the MAUI 11 rollout, including the Android API 24 and iOS 15 floors.
 - P1: Backend API client for shows and holds; server must stay the source of truth for availability.
 - P1: Show a hold countdown and release the selection when it expires; persist confirmed bookings.
-- P2: Build `net8.0-ios` on a macOS runner.
+- P2: Verify seat selection, quote and hold confirmation on Android and iOS devices before release.
 - P2: Add a solution file or `Directory.Build.props` to share analyzer settings
   between core and app.
 
